@@ -1,4 +1,3 @@
-
 <a href="https://github.com/la9lou9">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
